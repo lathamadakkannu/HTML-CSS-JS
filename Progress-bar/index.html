@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Progress Bar</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+    }
+    #progressbar-section {
+      padding: 150px 20px;
+    }
+    #progress {
+      margin: 20px auto;
+      width: 80%;
+      height: 40px;
+      background-color: #70706b;
+      border-radius: 20px;
+      overflow: hidden;
+      position: relative;
+    }
+    #bar {
+      background-color: #771c1c;
+      width: 0%;
+      height: 100%;
+      transition: width 0.1s linear;
+    }
+    #loading {
+      font-size: 18px;
+      margin-top: 10px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+
+  <section id="progressbar-section">
+    <h1>Progress Bar</h1>
+    <div id="progress">
+      <div id="bar"></div>
+    </div>
+    <p id="loading"></p>
+  </section>
+
+  <script src="main.js"></script>
+</body>
+</html>

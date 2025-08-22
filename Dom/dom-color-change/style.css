@@ -1,0 +1,33 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#color h1 {
+    text-align: center;
+    padding-top: 30px;
+}
+
+#para {
+    padding: 25px;
+    font-size: 20px;
+    cursor: pointer; 
+}
+
+.container {
+    padding-left: 20%;
+    padding-top: 50px;
+    font-size: 20px;
+}
+
+.container label {
+    margin-right: 10px;
+}
+
+.container input {
+    margin-right: 30px;
+    padding: 5px 10px;
+    font-size: 16px;
+}
+s

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bill Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="form">
+        <div class="bill-card">
+            <div class="text">Bill Calculator</div> 
+            <form id="bill-form">
+                <div class="input-box">
+                    <input type="number" id="bill-amount" placeholder="Bill Amount">
+                </div>
+                
+                <div class="input-box">
+                    <input type="number" id="tips" placeholder="Tips in %">
+                </div>
+
+                <div class="btn-container">
+                    <button id="btn">Calculate</button>
+                </div>
+            </form>
+
+            <!-- Display results below the form -->
+            <div class="results">
+                <p id="tips-rs-display">Tips in Rs: -</p>
+                <p id="total-display">Total: -</p>
+            </div>
+        </div>
+    </section>
+    
+    <script src="main.js"></script>
+</body>
+</html>

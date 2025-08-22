@@ -1,0 +1,35 @@
+/* Mobile devices */
+@media (max-width: 480px) {
+    .card-row {
+        display: block;
+    }
+    .card-col {
+        width: 90%;
+        margin: auto;
+        padding: 10px 0;
+    }
+}
+
+/* Tablets */
+@media (min-width: 481px) and (max-width: 960px) {
+    .card-row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .card-col {
+        width: 50%;
+        padding: 10px;
+    }
+}
+
+/* Laptops & Desktops */
+@media (min-width: 961px) {
+    .card-row {
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .card-col {
+        width: 33.33%;
+        padding: 10px;
+    }
+}

@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    padding: 20px;
+}
+
+.tooltip-container {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    margin-top: 50px;
+}
+
+/* ===== Design 1: Slide Down Tooltip ===== */
+.tooltip-card {
+    position: relative;
+    width: 300px;
+    text-align: center;
+}
+
+.tooltip-btn {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.tooltip-content {
+    display: none;
+    background: #f0f0f0;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+    position: relative;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    transition: all 0.3s ease;
+}
+
+.tooltip-content.show {
+    display: block;
+}
+
+.tooltip-content .close {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+/* ===== Design 2: Hover Tooltip with Arrow ===== */
+.hover-tooltip {
+    position: relative;
+    display: inline-block;
+    font-size: 18px;
+}
+
+.hover-btn {
+    padding: 10px 20px;
+    background: #007bff;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hover-text {
+    visibility: hidden;
+    width: 200px;
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 8px;
+    border-radius: 5px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%; 
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.hover-text::after {
+    content: "";
+    position: absolute;
+    top: 100%; 
+    left: 50%;
+    transform: translateX(-50%);
+    border-width: 5px;
+    border-style: solid;
+    border-color: #333 transparent transparent transparent;
+}
+
+.hover-tooltip:hover .hover-text {
+    visibility: visible;
+    opacity: 1;
+}
+
+/* ===== Design 3: Fade-in Tooltip Card ===== */
+.fade-tooltip-card {
+    position: relative;
+    width: 300px;
+    text-align: center;
+}
+
+.fade-btn {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.fade-tooltip {
+    display: none;
+    opacity: 0;
+    background: #007bff;
+    color: #fff;
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 10px;
+    transition: opacity 0.5s;
+    position: relative;
+}
+
+.fade-tooltip.show {
+    display: block;
+    opacity: 1;
+}
+
+.fade-tooltip .fade-close {
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
